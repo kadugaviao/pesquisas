@@ -38,5 +38,9 @@ def pesquisa_fibonacci(arr, item):
     return "Elemento não está na lista..."
 
 arr = [1, 3, 5, 7, 9]
-print(pesquisa_fibonacci(arr, 9))
 
+print(pesquisa_fibonacci(arr, 9))
+print(pesquisa_fibonacci(arr, 1))
+print(pesquisa_fibonacci(arr, 5))
+print(pesquisa_fibonacci(arr, 9))
+print(pesquisa_fibonacci(arr, 4))
